@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Factura electrónica de ejemplo (datos ficticios) para la demo de VOC -->
+<autorizacion>
+  <estado>AUTORIZADO</estado>
+  <numeroAutorizacion>1511202601179234567800120010020000045121234567818</numeroAutorizacion>
+  <fechaAutorizacion>2026-11-15T10:24:11-05:00</fechaAutorizacion>
+  <ambiente>PRODUCCIÓN</ambiente>
+  <comprobante><![CDATA[
+<factura id="comprobante" version="1.1.0">
+  <infoTributaria>
+    <ambiente>2</ambiente>
+    <tipoEmision>1</tipoEmision>
+    <razonSocial>TEXTILES ANDINOS S.A.</razonSocial>
+    <nombreComercial>Textiles Andinos</nombreComercial>
+    <ruc>1792345678001</ruc>
+    <claveAcceso>1511202601179234567800120010020000045121234567818</claveAcceso>
+    <codDoc>01</codDoc>
+    <estab>001</estab>
+    <ptoEmi>002</ptoEmi>
+    <secuencial>000004512</secuencial>
+    <dirMatriz>Av. Galo Plaza Lasso N45-120, Quito</dirMatriz>
+  </infoTributaria>
+  <infoFactura>
+    <fechaEmision>15/11/2026</fechaEmision>
+    <obligadoContabilidad>SI</obligadoContabilidad>
+    <tipoIdentificacionComprador>04</tipoIdentificacionComprador>
+    <razonSocialComprador>SUPERMERCADOS DEL PACIFICO S.A.</razonSocialComprador>
+    <identificacionComprador>0992345671001</identificacionComprador>
+    <totalSinImpuestos>10782.61</totalSinImpuestos>
+    <totalDescuento>0.00</totalDescuento>
+    <totalConImpuestos>
+      <totalImpuesto>
+        <codigo>2</codigo>
+        <codigoPorcentaje>4</codigoPorcentaje>
+        <baseImponible>10782.61</baseImponible>
+        <valor>1617.39</valor>
+      </totalImpuesto>
+    </totalConImpuestos>
+    <importeTotal>12400.00</importeTotal>
+    <moneda>DOLAR</moneda>
+  </infoFactura>
+  <detalles>
+    <detalle>
+      <descripcion>Tela jersey algodón 180 g/m2</descripcion>
+      <cantidad>400</cantidad>
+      <precioUnitario>23.00</precioUnitario>
+      <precioTotalSinImpuesto>9200.00</precioTotalSinImpuesto>
+    </detalle>
+    <detalle>
+      <descripcion>Rib 1x1 teñido</descripcion>
+      <cantidad>120</cantidad>
+      <precioUnitario>13.188</precioUnitario>
+      <precioTotalSinImpuesto>1582.61</precioTotalSinImpuesto>
+    </detalle>
+  </detalles>
+</factura>
+  ]]></comprobante>
+</autorizacion>

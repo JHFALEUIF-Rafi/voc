@@ -1,0 +1,10 @@
+# Estado interno de la herramienta de diseño (capturas del diseño anterior, cachés)
+.impeccable/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
