@@ -97,6 +97,43 @@ El sitio es estático: no hay que compilar nada.
 
 Funciona en esa subruta porque todas las rutas son relativas, y las vistas usan `#/` (por ejemplo `#/cobros`), así que recargar o compartir un enlace nunca da 404. El archivo `.nojekyll` evita que GitHub procese el sitio con Jekyll.
 
+## Actualizar la página publicada
+
+Repositorio: https://github.com/JHFALEUIF-Rafi/voc · Página: https://jhfaleuif-rafi.github.io/voc/
+
+GitHub Pages publica lo que haya en la rama `main`. **Cada push a `main` vuelve a publicar el sitio solo**, en uno o dos minutos; no hay que compilar nada ni tocar la configuración de Pages.
+
+1. Haz los cambios en los archivos y pruébalos en local (ver [Probar en local](#probar-en-local)).
+2. Súbelos:
+   ```bash
+   git add .
+   git commit -m "Describe el cambio"
+   git push
+   ```
+3. Sigue el despliegue en la pestaña **Actions** del repositorio (flujo *pages build and deployment*). Cuando sale el visto verde, el cambio ya está en línea. También se puede ver desde la terminal:
+   ```bash
+   gh api repos/JHFALEUIF-Rafi/voc/pages/builds/latest --jq .status   # "built" = listo
+   ```
+4. Si la página sigue mostrando la versión anterior, es la caché del navegador: recarga con **Ctrl + F5** (en el celular, cierra la pestaña o la app instalada y vuelve a abrirla).
+
+Para deshacer un cambio ya publicado, revierte su commit y súbelo; la página vuelve a la versión anterior:
+
+```bash
+git log --oneline          # busca el commit
+git revert <id-del-commit>
+git push
+```
+
+**Lo que un push no actualiza:**
+
+| Cambio | Cómo se aplica |
+|---|---|
+| HTML, CSS, JS, íconos, ejemplos | Push a `main` (se publica solo) |
+| `js/config.js` (URL o clave de Supabase) | Push a `main`; usa siempre la clave **anon/publishable**, nunca la `service_role` |
+| Tablas, reglas RLS o funciones (`supabase/esquema.sql`) | Ejecutar el SQL nuevo a mano en el **SQL Editor** de Supabase; GitHub no toca la base de datos |
+| Datos (empresas, operaciones, cuenta demo) | Viven en Supabase, no en el repositorio; un push no los borra ni los cambia |
+| Ajustes de Auth (por ejemplo "Confirm email") | Panel de Supabase → Authentication |
+
 ## Probar en local
 
 Cualquier servidor estático sirve. Por ejemplo, con Python o Node:
