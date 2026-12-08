@@ -84,6 +84,6 @@ Se hicieron con Edge sin ventana y una página de pruebas que maneja la app:
 
 ## 7. Pendiente
 1. Antes de presentar, reiniciar la cuenta demo (fragmento al final de `supabase/esquema.sql`).
-2. Subir el repositorio a GitHub y activar Pages.
+2. ~~Subir el repositorio a GitHub y activar Pages.~~ Hecho: https://github.com/JHFALEUIF-Rafi/voc, publicado en https://jhfaleuif-rafi.github.io/voc/ (cada push a `main` se publica solo).
 3. Abrir la URL publicada en un **celular físico**: el notch, el teclado y la respuesta táctil no se pueden comprobar en el emulador.
 4. La versión anterior publicada en claude.ai (slug `0b1761b0-dae5-4935-a8ad-59cd759edc95`) no se tocó y sigue con el diseño viejo y la base de datos en la nube.

@@ -2,6 +2,8 @@
 
 VOC (Valoración de Obligaciones Comerciales) es una app web de *factoring* para PYMES ecuatorianas. La empresa sube el XML de una factura electrónica que un cliente grande le pagará a 30, 60 o 90 días y recibe **hoy el 85 %** de su valor. Ve el costo exacto antes de aceptar.
 
+**Demo en línea:** https://jhfaleuif-rafi.github.io/voc/
+
 > Proyecto académico. Los servicios externos (SRI, buró de crédito, firma electrónica, banco, SMS) están **simulados**. Los datos se guardan en Supabase si está configurado, o si no en el navegador. No mueve dinero real.
 
 ## Modelo de negocio
